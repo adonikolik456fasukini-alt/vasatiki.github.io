@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Кофейня «Бодрость» — свежий кофе каждый день</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=PT+Serif:ital@0;1&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- ================= ХЕДЕР ================= -->
+    <header class="header">
+        <div class="header__inner">
+            <a href="index.html" class="logo" aria-label="Кофейня Бодрость — на главную">
+                <img src="img/logo.svg" alt="Логотип кофейни «Бодрость»" class="logo__img" width="48" height="48">
+                <span class="logo__text">Бодрость</span>
+            </a>
+
+            <nav class="nav" aria-label="Основное меню">
+                <ul class="nav__list">
+                    <li class="nav__item">
+                        <a href="index.html" class="nav__link active">Главная</a>
+                    </li>
+                    <li class="nav__item nav__item--has-sub">
+                        <a href="#menu" class="nav__link">Меню</a>
+                        <ul class="nav__sub">
+                            <li><a href="#menu" class="nav__sub-link">Кофе</a></li>
+                            <li><a href="#menu" class="nav__sub-link">Чай и матча</a></li>
+                            <li><a href="#menu" class="nav__sub-link">Десерты</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav__item nav__item--has-sub">
+                        <a href="#about" class="nav__link">О нас</a>
+                        <ul class="nav__sub">
+                            <li><a href="#about" class="nav__sub-link">История</a></li>
+                            <li><a href="#about" class="nav__sub-link">Команда</a></li>
+                            <li><a href="#about" class="nav__sub-link">Обжарка</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#gallery" class="nav__link">Галерея</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#contacts" class="nav__link">Контакты</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#form" class="nav__link nav__link--cta">Связаться</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ================= ОСНОВНАЯ ЧАСТЬ ================= -->
+    <main>
+
+        <!-- Hero -->
+        <section class="hero" id="top">
+            <div class="hero__inner">
+                <h1 class="hero__title">Свежий кофе<br>каждый день</h1>
+                <p class="hero__subtitle">Обжариваем зёрна сами, варим с любовью и угощаем
+                    десертами собственного производства.</p>
+                <a href="#menu" class="btn btn--primary">Смотреть меню</a>
+            </div>
+        </section>
+
+        <!-- Меню -->
+        <section class="section" id="menu">
+            <div class="container">
+                <h2 class="section__title">Наше меню</h2>
+                <p class="section__lead">Три направления, которые мы любим больше всего.</p>
+
+                <div class="cards">
+                    <article class="card">
+                        <img src="img/coffee-1.jpg" alt="Чашка эспрессо на деревянной столешнице" class="card__img" width="400" height="260">
+                        <h3 class="card__title">Кофе</h3>
+                        <p class="card__text">Эспрессо, капучино, латте, флэт-уайт и авторские
+                            сезонные напитки на основе свежеобжаренных зёрен.</p>
+                        <span class="card__price">от 150 ₽</span>
+                    </article>
+
+                    <article class="card">
+                        <img src="img/coffee-2.jpg" alt="Матча-латте с рисунком на пенке" class="card__img" width="400" height="260">
+                        <h3 class="card__title">Чай и матча</h3>
+                        <p class="card__text">Классические чаи, травяные сборы и церемониальная
+                            матча. Завариваем правильно и подаём красиво.</p>
+                        <span class="card__price">от 120 ₽</span>
+                    </article>
+
+                    <article class="card">
+                        <img src="img/coffee-3.jpg" alt="Круассан и кусок шоколадного торта на тарелке" class="card__img" width="400" height="260">
+                        <h3 class="card__title">Десерты</h3>
+                        <p class="card__text">Круассаны, чизкейк, брауни и веганские батончики.
+                            Всё печём сами каждое утро.</p>
+                        <span class="card__price">от 90 ₽</span>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- О нас -->
+        <section class="section section--alt" id="about">
+            <div class="container">
+                <h2 class="section__title">О нас</h2>
+
+                <div class="about">
+                    <div class="about__text">
+                        <h3>История</h3>
+                        <p>Кофейня «Бодрость» открылась в 2015 году как маленькая
+                            обжарочная мастерская. Сегодня у нас два зала, своя
+                            обжарка и команда из восьми человек.</p>
+
+                        <h3>Команда</h3>
+                        <p>Бариста с опытом от трёх лет, шеф-кондитер и обжарщик —
+                            все они любят своё дело и рады рассказать о нём.</p>
+
+                        <h3>Обжарка</h3>
+                        <p>Мы обжариваем зёрна небольшими партиями каждую неделю,
+                            поэтому кофе всегда свежий.</p>
+                    </div>
+
+                    <aside class="about__aside">
+                        <h3 class="about__aside-title">Факты о нас</h3>
+                        <ul class="facts">
+                            <li class="facts__item"><span class="facts__num">10</span> лет на рынке</li>
+                            <li class="facts__item"><span class="facts__num">2</span> зала в центре города</li>
+                            <li class="facts__item"><span class="facts__num">8</span> человек в команде</li>
+                            <li class="facts__item"><span class="facts__num">100%</span> своя обжарка</li>
+                        </ul>
+                    </aside>
+                </div>
+            </div>
+        </section>
+
+        <!-- Галерея -->
+        <section class="section" id="gallery">
+            <div class="container">
+                <h2 class="section__title">Галерея</h2>
+                <p class="section__lead">Немного атмосферы нашей кофейни.</p>
+
+                <div class="gallery">
+                    <figure class="gallery__item">
+                        <img src="img/coffee-1.jpg" alt="Эспрессо крупным планом" class="gallery__img" width="400" height="400">
+                        <figcaption class="gallery__caption">Эспрессо</figcaption>
+                    </figure>
+                    <figure class="gallery__item">
+                        <img src="img/coffee-2.jpg" alt="Матча-латте" class="gallery__img" width="400" height="400">
+                        <figcaption class="gallery__caption">Матча-латте</figcaption>
+                    </figure>
+                    <figure class="gallery__item">
+                        <img src="img/coffee-3.jpg" alt="Десерты на витрине" class="gallery__img" width="400" height="400">
+                        <figcaption class="gallery__caption">Десерты</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <!-- Форма обратной связи -->
+        <section class="section section--alt" id="form">
+            <div class="container">
+                <h2 class="section__title">Напишите нам</h2>
+                <p class="section__lead">Ответим в течение рабочего дня.</p>
+
+                <form action="#" method="post" class="form">
+                    <div class="form__row">
+                        <div class="form__group">
+                            <label for="name" class="form__label">Имя *</label>
+                            <input type="text" id="name" name="name" class="form__input"
+                                   placeholder="Иван" required>
+                        </div>
+
+                        <div class="form__group">
+                            <label for="email" class="form__label">E-mail *</label>
+                            <input type="email" id="email" name="email" class="form__input"
+                                   placeholder="ivan@example.com" required>
+                        </div>
+                    </div>
+
+                    <div class="form__row">
+                        <div class="form__group">
+                            <label for="phone" class="form__label">Телефон</label>
+                            <input type="tel" id="phone" name="phone" class="form__input"
+                                   pattern="\+7\s?[0-9]{3}\s?[0-9]{3}\s?[0-9]{2}\s?[0-9]{2}"
+                                   placeholder="+7 999 123 45 67">
+                        </div>
+
+                        <div class="form__group">
+                            <label for="topic" class="form__label">Тема обращения</label>
+                            <select id="topic" name="topic" class="form__input form__select">
+                                <option value="order">Заказ</option>
+                                <option value="booking">Бронирование столика</option>
+                                <option value="feedback">Отзыв</option>
+                                <option value="other">Другое</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form__group">
+                        <label for="message" class="form__label">Сообщение</label>
+                        <textarea id="message" name="message" class="form__input form__textarea"
+                                  rows="5" placeholder="Ваше сообщение..."></textarea>
+                    </div>
+
+                    <div class="form__group form__group--check">
+                        <input type="checkbox" id="agree" name="agree" class="form__checkbox" required>
+                        <label for="agree" class="form__label form__label--check">
+                            Я согласен(на) на обработку персональных данных *
+                        </label>
+                    </div>
+
+                    <div class="form__actions">
+                        <button type="submit" class="btn btn--primary">Отправить</button>
+                        <button type="reset" class="btn btn--secondary">Очистить</button>
+                    </div>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ================= ФУТЕР ================= -->
+    <footer class="footer" id="contacts">
+        <div class="footer__inner">
+            <div class="footer__col">
+                <h2 class="footer__title">Контакты</h2>
+                <address class="footer__address">
+                    г. Москва, ул. Кофейная, 12<br>
+                    Телефон: <a href="tel:+79991234567" class="footer__link">+7 (999) 123-45-67</a><br>
+                    E-mail: <a href="mailto:hello@bodrost.ru" class="footer__link">hello@bodrost.ru</a>
+                </address>
+            </div>
+
+            <div class="footer__col">
+                <h2 class="footer__title">Разделы</h2>
+                <ul class="footer__list">
+                    <li><a href="#menu" class="footer__link">Меню</a></li>
+                    <li><a href="#about" class="footer__link">О нас</a></li>
+                    <li><a href="#gallery" class="footer__link">Галерея</a></li>
+                    <li><a href="#form" class="footer__link">Связаться</a></li>
+                </ul>
+            </div>
+
+            <div class="footer__col">
+                <h2 class="footer__title">Мы в соцсетях</h2>
+                <ul class="footer__list">
+                    <li><a href="#" class="footer__link">ВКонтакте</a></li>
+                    <li><a href="#" class="footer__link">Telegram</a></li>
+                    <li><a href="#" class="footer__link">Дзен</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <p class="footer__copy">© 2026 Иванов И. И.</p>
+    </footer>
+
+</body>
+</html>
