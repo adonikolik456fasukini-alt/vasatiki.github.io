@@ -1,0 +1,9 @@
+site/
+├── index.html
+├── css/
+│   └── style.css
+└── img/
+    ├── logo.svg
+    ├── coffee-1.jpg
+    ├── coffee-2.jpg
+    └── coffee-3.jpg
