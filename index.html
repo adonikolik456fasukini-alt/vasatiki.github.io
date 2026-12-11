@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Студия веб-дизайна «Пиксель» — сайты, которые работают</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- ================= ХЕДЕР ================= -->
+    <header class="header">
+        <div class="header__inner">
+            <a href="index.html" class="logo" aria-label="Студия Пиксель — на главную">
+                <img src="img/logo.svg" alt="Логотип студии веб-дизайна «Пиксель»" class="logo__img" width="44" height="44">
+                <span class="logo__text">Пиксель</span>
+            </a>
+
+            <nav class="nav" aria-label="Основное меню">
+                <ul class="nav__list">
+                    <li class="nav__item">
+                        <a href="index.html" class="nav__link active">Главная</a>
+                    </li>
+                    <li class="nav__item nav__item--has-sub">
+                        <a href="#services" class="nav__link">Услуги</a>
+                        <ul class="nav__sub">
+                            <li><a href="#services" class="nav__sub-link">Лендинги</a></li>
+                            <li><a href="#services" class="nav__sub-link">Корпоративные сайты</a></li>
+                            <li><a href="#services" class="nav__sub-link">Интернет-магазины</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav__item nav__item--has-sub">
+                        <a href="#portfolio" class="nav__link">Портфолио</a>
+                        <ul class="nav__sub">
+                            <li><a href="#portfolio" class="nav__sub-link">Веб-сайты</a></li>
+                            <li><a href="#portfolio" class="nav__sub-link">Брендинг</a></li>
+                            <li><a href="#portfolio" class="nav__sub-link">Мобильные приложения</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#team" class="nav__link">Команда</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#contacts" class="nav__link">Контакты</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#form" class="nav__link nav__link--cta">Обсудить проект</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ================= ОСНОВНАЯ ЧАСТЬ ================= -->
+    <main>
+
+        <!-- Hero -->
+        <section class="hero" id="top">
+            <div class="hero__inner">
+                <h1 class="hero__title">Создаём сайты,<br>которые продают</h1>
+                <p class="hero__subtitle">Дизайн, вёрстка и запуск под ключ. От идеи до готового
+                    продукта — с вниманием к деталям и срокам.</p>
+                <a href="#form" class="btn btn--primary">Обсудить проект</a>
+            </div>
+        </section>
+
+        <!-- Услуги -->
+        <section class="section" id="services">
+            <div class="container">
+                <h2 class="section__title">Услуги</h2>
+                <p class="section__lead">Полный цикл разработки — от прототипа до публикации.</p>
+
+                <div class="cards">
+                    <article class="card">
+                        <img src="img/service-1.jpg" alt="Эскизы и прототипы лендинга на экране" class="card__img" width="400" height="260">
+                        <h3 class="card__title">Лендинги</h3>
+                        <p class="card__text">Одностраничные сайты под запуск продукта,
+                            акции и рекламные кампании. Быстро, чётко, с конверсией.</p>
+                        <span class="card__price">от 40 000 ₽</span>
+                    </article>
+
+                    <article class="card">
+                        <img src="img/service-2.jpg" alt="Корпоративный сайт на мониторе ноутбука" class="card__img" width="400" height="260">
+                        <h3 class="card__title">Корпоративные сайты</h3>
+                        <p class="card__text">Многостраничные сайты для компаний: структура,
+                            каталог услуг, новости и интеграция с CMS.</p>
+                        <span class="card__price">от 90 000 ₽</span>
+                    </article>
+
+                    <article class="card">
+                        <img src="img/service-3.jpg" alt="Интернет-магазин с товарами на экране планшета" class="card__img" width="400" height="260">
+                        <h3 class="card__title">Интернет-магазины</h3>
+                        <p class="card__text">Каталог, корзина, оплата и доставка. Продуманный
+                            путь покупателя от первого клика до заказа.</p>
+                        <span class="card__price">от 150 000 ₽</span>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Портфолио -->
+        <section class="section section--alt" id="portfolio">
+            <div class="container">
+                <h2 class="section__title">Портфолио</h2>
+                <p class="section__lead">Проекты, которыми мы гордимся.</p>
+
+                <div class="portfolio">
+                    <article class="work">
+                        <a href="#" class="work__link">
+                            <img src="img/work-1.jpg" alt="Главная страница сайта кофейни на ноутбуке" class="work__img" width="600" height="420">
+                            <span class="work__overlay">
+                                <span class="work__name">Кофейня «Бодрость»</span>
+                                <span class="work__tag">Веб-сайт</span>
+                            </span>
+                        </a>
+                    </article>
+
+                    <article class="work">
+                        <a href="#" class="work__link">
+                            <img src="img/work-2.jpg" alt="Айдентика и брендинг для сети велосипедов" class="work__img" width="600" height="420">
+                            <span class="work__overlay">
+                                <span class="work__name">Velo — брендинг</span>
+                                <span class="work__tag">Брендинг</span>
+                            </span>
+                        </a>
+                    </article>
+
+                    <article class="work">
+                        <a href="#" class="work__link">
+                            <img src="img/work-3.jpg" alt="Мобильное приложение доставки на смартфоне" class="work__img" width="600" height="420">
+                            <span class="work__overlay">
+                                <span class="work__name">FastEat — приложение</span>
+                                <span class="work__tag">Мобильное приложение</span>
+                            </span>
+                        </a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Команда -->
+        <section class="section" id="team">
+            <div class="container">
+                <h2 class="section__title">Команда</h2>
+                <p class="section__lead">Небольшая команда, которая делает большие проекты.</p>
+
+                <div class="team">
+                    <article class="member">
+                        <img src="img/team-1.jpg" alt="Портрет Анны Смирновой, арт-директора студии" class="member__img" width="320" height="320">
+                        <h3 class="member__name">Анна Смирнова</h3>
+                        <p class="member__role">Арт-директор</p>
+                        <p class="member__desc">Отвечает за визуальный стиль и целостность
+                            каждого проекта.</p>
+                    </article>
+
+                    <article class="member">
+                        <img src="img/team-2.jpg" alt="Портрет Дмитрия Козлова, ведущего разработчика" class="member__img" width="320" height="320">
+                        <h3 class="member__name">Дмитрий Козлов</h3>
+                        <p class="member__role">Ведущий разработчик</p>
+                        <p class="member__desc">Превращает макеты в быстрый и аккуратный
+                            код без лишних библиотек.</p>
+                    </article>
+
+                    <article class="member">
+                        <img src="img/team-3.jpg" alt="Портрет Марии Лебедевой, UX/UI-дизайнера" class="member__img" width="320" height="320">
+                        <h3 class="member__name">Мария Лебедева</h3>
+                        <p class="member__role">UX/UI-дизайнер</p>
+                        <p class="member__desc">Исследует пользователей и проектирует
+                            удобные интерфейсы.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Форма обратной связи -->
+        <section class="section section--alt" id="form">
+            <div class="container">
+                <h2 class="section__title">Обсудить проект</h2>
+                <p class="section__lead">Расскажите о задаче — ответим в течение рабочего дня.</p>
+
+                <form action="#" method="post" class="form">
+                    <div class="form__row">
+                        <div class="form__group">
+                            <label for="name" class="form__label">Имя *</label>
+                            <input type="text" id="name" name="name" class="form__input"
+                                   placeholder="Иван" required>
+                        </div>
+
+                        <div class="form__group">
+                            <label for="email" class="form__label">E-mail *</label>
+                            <input type="email" id="email" name="email" class="form__input"
+                                   placeholder="ivan@example.com" required>
+                        </div>
+                    </div>
+
+                    <div class="form__row">
+                        <div class="form__group">
+                            <label for="phone" class="form__label">Телефон</label>
+                            <input type="tel" id="phone" name="phone" class="form__input"
+                                   pattern="\+7\s?[0-9]{3}\s?[0-9]{3}\s?[0-9]{2}\s?[0-9]{2}"
+                                   placeholder="+7 999 123 45 67">
+                        </div>
+
+                        <div class="form__group">
+                            <label for="topic" class="form__label">Тип проекта</label>
+                            <select id="topic" name="topic" class="form__input form__select">
+                                <option value="landing">Лендинг</option>
+                                <option value="corporate">Корпоративный сайт</option>
+                                <option value="shop">Интернет-магазин</option>
+                                <option value="other">Другое</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form__group">
+                        <label for="message" class="form__label">Сообщение</label>
+                        <textarea id="message" name="message" class="form__input form__textarea"
+                                  rows="5" placeholder="Коротко о задаче, сроках и бюджете..."></textarea>
+                    </div>
+
+                    <div class="form__group form__group--check">
+                        <input type="checkbox" id="agree" name="agree" class="form__checkbox" required>
+                        <label for="agree" class="form__label form__label--check">
+                            Я согласен(на) на обработку персональных данных *
+                        </label>
+                    </div>
+
+                    <div class="form__actions">
+                        <button type="submit" class="btn btn--primary">Отправить</button>
+                        <button type="reset" class="btn btn--secondary">Очистить</button>
+                    </div>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ================= ФУТЕР ================= -->
+    <footer class="footer" id="contacts">
+        <div class="footer__inner">
+            <div class="footer__col">
+                <h2 class="footer__title">Контакты</h2>
+                <address class="footer__address">
+                    г. Санкт-Петербург, наб. Реки, 25<br>
+                    Телефон: <a href="tel:+79991234567" class="footer__link">+7 (999) 123-45-67</a><br>
+                    E-mail: <a href="mailto:hello@pixel.studio" class="footer__link">hello@pixel.studio</a>
+                </address>
+            </div>
+
+            <div class="footer__col">
+                <h2 class="footer__title">Разделы</h2>
+                <ul class="footer__list">
+                    <li><a href="#services" class="footer__link">Услуги</a></li>
+                    <li><a href="#portfolio" class="footer__link">Портфолио</a></li>
+                    <li><a href="#team" class="footer__link">Команда</a></li>
+                    <li><a href="#form" class="footer__link">Обсудить проект</a></li>
+                </ul>
+            </div>
+
+            <div class="footer__col">
+                <h2 class="footer__title">Мы в соцсетях</h2>
+                <ul class="footer__list">
+                    <li><a href="#" class="footer__link">Behance</a></li>
+                    <li><a href="#" class="footer__link">Dribbble</a></li>
+                    <li><a href="#" class="footer__link">Telegram</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <p class="footer__copy">© 2026 Иванов И. И.</p>
+    </footer>
+
+</body>
+</html>
